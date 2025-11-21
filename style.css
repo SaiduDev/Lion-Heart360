@@ -1,0 +1,457 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: rgb(193, 84, 84);
+}
+header h1{
+    flex: 1;
+    margin: 20px;
+    color: white;
+
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    flex: 1;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   margin: 20px;
+}
+.burger{
+    font-size: 23px;
+    color: white;
+    display: none;
+}
+.navbar .a{
+    padding: 15px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: scale 1s;
+    cursor: pointer;
+}
+.navbar .a:hover{
+border-bottom: 4px solid white;
+scale: 0.9;
+
+}
+.h2{
+    text-align: center;
+    font-size: 30px;
+    color:white ;
+    background: burlywood;
+    height: 80px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.fa-brands{
+    box-shadow: -1px -1px 5px black, 1px 5px 5px black;
+    border-radius: 20px;
+    font-size: 28px;
+    margin: 10px;
+    padding: 5px;
+    transition: 1.5s scale;
+    cursor: pointer;
+    background: none;
+}
+.fa-brands:hover{
+    box-shadow: -3px -3px 5px black, 2px 5px 5px black;
+    scale: 0.8;
+    cursor: pointer;
+    background: white;
+}
+.fa-facebook{
+    color: blue;
+    background: none;
+}
+.fa-whatsapp{
+    color: green;
+    background: none;
+}
+.fa-tiktok{
+    color: black;
+    background: none;
+}
+.fa-envelope{
+    color: burlywood;
+    background: none;
+    box-shadow: -1px -1px 5px black, 1px 5px 5px black;
+    border-radius: 20px;
+    font-size: 28px;
+    margin: 10px;
+    padding: 5px;
+    transition: 1.5s scale;
+    cursor: pointer;
+    background: none;
+}
+.fa-envelope:hover{
+    box-shadow: -3px -3px 5px black, 2px 5px 5px black;
+    scale: 0.8;
+    cursor: pointer;
+    background: white;
+
+}
+.intro-sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    height: 600px;
+ background-image: url(Aug-21-software-engineering-program-opt.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-shadow: -1px -1px 4px black, 1px 4px 4px black;
+}
+.intro-sec div{
+    background: rgba(red, green, blue, alpha);
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    backdrop-filter: blur(3px);
+}
+#getStarted{
+    height: 40px;
+    width: 260px;
+    margin: 20px;
+    font-size: 21px;
+    font-weight: bold;
+    border-radius: 20px;
+    background: none;
+    border: 3px solid white;
+    color: white;
+    box-shadow: -3px -3px 5px black, 2px 5px 5px black;
+
+    cursor: pointer;
+
+
+}
+#getStarted:hover{
+    background: white;
+    color: black;
+}
+.service-sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 600px;
+    background-image: url(iStock-1338373380.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.service-sec .service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    height: 300px;
+    width: 30%;
+    box-shadow: -3px -3px 5px black, 2px 5px 5px black;
+    margin: 20px;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    font-size: 21px;
+    font-weight: bold;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+}
+#ser1{
+    background-color: burlywood;
+   color: white;
+   border: 5px solid white;
+}
+ #ser2{
+    border: 5px solid burlywood;
+    color: rgb(185, 120, 35);
+ }
+.fa-code{
+    font-size: 40px;
+    color: white;
+}
+.fa-shield-alt{
+    font-size: 40px;
+ 
+    color: white;
+}
+.fa-chart-line{
+    font-size: 40px;
+    color: rgb(192, 138, 67);
+
+}
+.service-sec .service:hover{
+    box-shadow: -2px -3px 6px blue, 3px 7px 7px yellow;
+
+}
+
+.project-sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+   
+
+}
+.project-sec img{
+    width: 95%;
+    height: 250px;
+    
+}
+.project-sec div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 15px;
+    width: 50%;
+    height: 420px;
+    margin: 20px;
+    box-shadow: -2px -2px 6px black, 2px 7px 7px black;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+  
+    
+}
+.project-sec div:hover{
+    box-shadow: -2px -3px 6px blue, 3px 7px 7px yellow;
+
+}
+.project-sec #p1{
+    background-color: rgb(207, 149, 74);
+   color: white;
+   border: 5px solid ;
+}
+.project-sec #p2{
+    background-color: whitesmoke;
+    color: rgb(207, 149, 74) ;
+    border: 5px solid rgb(207, 149, 74) ;
+}
+.project-sec div button{
+    width: 180px;
+    height: 50px;
+    border-radius: 20px;
+    box-shadow: -2px -2px 6px black, 2px 7px 7px black;
+
+}
+.project-sec #p1 button{
+    background-color: rgb(207, 149, 74);
+   color: white;
+   border: 2px solid white;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   font-size: 21px;
+ 
+}
+.project-sec #p2 button{
+    background-color: whitesmoke;
+    color: rgb(207, 149, 74) ;
+    border: 2px solid rgb(207, 149, 74) ;
+    font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   font-size: 21px;
+}
+.contact-sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+.contact-sec .con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+border: 4px solid burlywood;
+    width: 50%;
+    height: 500px;
+    padding: 10px;
+}
+.contact-sec .con button{
+    width: 380px;
+    height: 60px;
+    border-radius: 20px;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 1s background-color;
+    cursor: pointer;
+}
+#b1{
+    background-color: burlywood;
+    color: white;
+}
+#b2{
+    background-color: white;
+    color: burlywood;
+    border: 3px solid burlywood;
+    
+}
+.mess-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+    height: 500px;
+    background: burlywood;
+    border: 2px solid white;
+    padding: 10px;
+}
+.mess-div input{
+    width: 350px;
+    height: 40px;
+    
+
+}
+.mess-div #Message{
+    height: 150px;
+    border-radius: 20px;
+}
+.mess-div label{
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
+}
+.mess-div #submit{
+    width: 350px;
+    height: 60px;
+    font-size: 21px;
+    font-weight: bold;
+    color: burlywood;
+    background: white;
+    box-shadow: -2px -2px 5px black, 2px 5px 5px black;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:  burlywood;
+    padding: 10px;
+}
+footer div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex: 1;
+    padding: 10px;
+    height: 350px;
+
+
+}
+#right{
+    margin: 0;
+    font-size: 21px;
+    background-color: burlywood;
+    padding: 20px;
+    text-align: center;
+}
+@media(max-width: 768px)  {
+    .burger{
+        display: flex;
+        margin: 35px;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    .navbar{
+        flex-direction: column;
+        display: none;
+        position: absolute;
+        width: 100%;
+        top: 80px;
+        background: black;
+        z-index: 9999;
+
+    }
+    .fa-tiktok{
+        color: white;
+        background: none;
+    }
+    .fa-tiktok:hover{
+        background-color: white;
+        color: black;
+    }
+    .navbar.show{
+        display: flex;
+        animation-name: navBar;
+        animation-duration: 0.5s;
+    }
+    #getStarted{
+        width: 70%;
+    }
+    .service-sec{
+        flex-direction: column;
+        height: auto;
+    }
+    .service-sec .service{
+        width: 78%;
+    }
+    .project-sec{
+        flex-direction: column;
+    }
+    .project-sec div{
+        width: 85%;
+    }
+    .contact-sec{
+        flex-direction: column;
+    }
+    .mess-div #submit{
+        width: 70%;
+    }
+    .mess-div input{
+        width: 300px;
+        
+    }
+    .contact-sec .con button{
+        width: 320px;
+    }
+    .con button .fa-tiktok{
+        background-color: white;
+        color: black;
+    }
+    .contact-sec .con{
+        width: 98%;
+    }
+    .mess-div{
+        width: 98%;
+        text-align: center;
+    }
+    .mess-div label{
+        text-align: left;
+    }
+    footer{
+        flex-direction: column;
+    }
+    footer .fa-tiktok{
+        background-color: white;
+        color: black;
+    }
+}
+@keyframes navBar {
+    from{
+        width: 0px;
+    }
+    to{
+        width: 100%;
+    }
+    
+}
